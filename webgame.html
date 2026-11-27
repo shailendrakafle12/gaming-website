@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Play & Explore</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #10101c;
+            color: white;
+        }
+
+        header {
+            background: #19192b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #8b5cf6;
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(135deg, #25104d, #111827);
+        }
+
+        .hero h2 {
+            font-size: 38px;
+        }
+
+        .games {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .game-card {
+            display: inline-block;
+            background: #202036;
+            width: 230px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .game-card button {
+            background: #8b5cf6;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #19192b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🎮 GameZone</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to GameZone!</h2>
+        <p>Discover games. Have fun. Play more!</p>
+    </section>
+
+    <section class="games" id="games">
+        <h2>Our Games</h2>
+
+        <div class="game-card">
+            <h3>Snake Game</h3>
+            <p>Enjoy the classic snake game.</p>
+            <button onclick="alert('Snake Game coming soon!')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <h3>Car Racing</h3>
+            <p>Get ready for racing!</p>
+            <button onclick="alert('Car Racing coming soon!')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <h3>Memory Game</h3>
+            <p>Test your memory skills.</p>
+            <button onclick="alert('Memory Game coming soon!')">
+                Play Now
+            </button>
+        </div>
+    </section>
+
+    <footer id="about">
+        <p>© 2026 GameZone. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
